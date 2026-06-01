@@ -4,12 +4,22 @@
   "description": "Local-first flight price tracker with optional Ollama summaries and source visit logging.",
   "private": false,
   "license": "MIT",
+  "author": "Kunal Sikri",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kunalsikri94/open-flight-tracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kunalsikri94/open-flight-tracker/issues"
+  },
+  "homepage": "https://github.com/kunalsikri94/open-flight-tracker#readme",
   "scripts": {
     "dev": "tsx src/main.ts",
     "build": "tsc -p tsconfig.json && node scripts/copy-ui.mjs",
     "start": "node dist/src/main.js",
     "test": "vitest run",
-    "lint:secrets": "node scripts/check-secrets.mjs"
+    "lint:secrets": "node scripts/check-secrets.mjs",
+    "check": "npm run lint:secrets && npm test && npm run build"
   },
   "keywords": [
     "flights",
