@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Open Flight Tracker</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="topbar">
+        <div>
+          <h1>Open Flight Tracker</h1>
+          <p id="status-line">Loading...</p>
+        </div>
+        <button id="run-now" type="button">Run Check</button>
+      </section>
+
+      <section class="grid">
+        <form id="watch-form" class="panel">
+          <h2>Add Watch</h2>
+          <label>
+            Name
+            <input name="name" value="Toronto to Vancouver" required />
+          </label>
+          <div class="two-col">
+            <label>
+              Origin
+              <input name="origin" value="YYZ" maxlength="3" required />
+            </label>
+            <label>
+              Destination
+              <input name="destination" value="YVR" maxlength="3" required />
+            </label>
+          </div>
+          <div class="two-col">
+            <label>
+              Depart
+              <input name="departureDate" type="date" required />
+            </label>
+            <label>
+              Return
+              <input name="returnDate" type="date" />
+            </label>
+          </div>
+          <div class="two-col">
+            <label>
+              Trip
+              <select name="tripMode">
+                <option value="round_trip">Round trip</option>
+                <option value="one_way">One way</option>
+              </select>
+            </label>
+            <label>
+              Adults
+              <input name="adults" type="number" min="1" max="9" value="1" required />
+            </label>
+          </div>
+          <div class="two-col">
+            <label>
+              Currency
+              <select name="currency">
+                <option>CAD</option>
+                <option>USD</option>
+                <option>EUR</option>
+                <option>GBP</option>
+              </select>
+            </label>
+            <label>
+              Max price
+              <input name="maxPrice" type="number" min="1" placeholder="optional" />
+            </label>
+          </div>
+          <button type="submit">Save Watch</button>
+        </form>
+
+        <section class="panel">
+          <h2>Sources</h2>
+          <div id="source-list" class="list"></div>
+        </section>
+      </section>
+
+      <section class="grid">
+        <section class="panel">
+          <h2>Watches</h2>
+          <div id="watch-list" class="list"></div>
+        </section>
+        <section class="panel">
+          <h2>Deals</h2>
+          <div id="deal-list" class="list"></div>
+        </section>
+      </section>
+
+      <section class="panel">
+        <h2>Visit Log</h2>
+        <div id="attempt-list" class="list"></div>
+      </section>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
