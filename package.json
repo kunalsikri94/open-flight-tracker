@@ -29,16 +29,16 @@
     "flight-tracker"
   ],
   "dependencies": {
-    "express": "^4.19.2",
-    "playwright": "^1.52.0",
-    "zod": "^3.24.4"
+    "express": "^5.2.1",
+    "playwright": "^1.61.0",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@types/express": "^4.17.21",
-    "@types/node": "^22.15.21",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.0.0",
     "tsx": "^4.19.4",
-    "typescript": "^5.8.3",
-    "vitest": "^3.1.4"
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
   },
   "engines": {
     "node": ">=20"
